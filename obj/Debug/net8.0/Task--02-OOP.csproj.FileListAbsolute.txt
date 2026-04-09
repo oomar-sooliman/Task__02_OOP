@@ -1,0 +1,14 @@
+D:\Route\Back-end\Tasks\Task--02-OOP\bin\Debug\net8.0\Task--02-OOP.exe
+D:\Route\Back-end\Tasks\Task--02-OOP\bin\Debug\net8.0\Task--02-OOP.deps.json
+D:\Route\Back-end\Tasks\Task--02-OOP\bin\Debug\net8.0\Task--02-OOP.runtimeconfig.json
+D:\Route\Back-end\Tasks\Task--02-OOP\bin\Debug\net8.0\Task--02-OOP.dll
+D:\Route\Back-end\Tasks\Task--02-OOP\bin\Debug\net8.0\Task--02-OOP.pdb
+D:\Route\Back-end\Tasks\Task--02-OOP\obj\Debug\net8.0\Task--02-OOP.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\Back-end\Tasks\Task--02-OOP\obj\Debug\net8.0\Task--02-OOP.AssemblyInfoInputs.cache
+D:\Route\Back-end\Tasks\Task--02-OOP\obj\Debug\net8.0\Task--02-OOP.AssemblyInfo.cs
+D:\Route\Back-end\Tasks\Task--02-OOP\obj\Debug\net8.0\Task--02-OOP.csproj.CoreCompileInputs.cache
+D:\Route\Back-end\Tasks\Task--02-OOP\obj\Debug\net8.0\Task--02-OOP.dll
+D:\Route\Back-end\Tasks\Task--02-OOP\obj\Debug\net8.0\refint\Task--02-OOP.dll
+D:\Route\Back-end\Tasks\Task--02-OOP\obj\Debug\net8.0\Task--02-OOP.pdb
+D:\Route\Back-end\Tasks\Task--02-OOP\obj\Debug\net8.0\Task--02-OOP.genruntimeconfig.cache
+D:\Route\Back-end\Tasks\Task--02-OOP\obj\Debug\net8.0\ref\Task--02-OOP.dll
